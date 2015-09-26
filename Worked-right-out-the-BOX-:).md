@@ -2,7 +2,7 @@ Welcome to the ivr-phone-tree-rails wiki!
 
 I followed instructions : 
 
-1. git clone , bundle install, the tests failed though, but I continue and ran rails server, and ngrok 3000.
+1. git clone , bundle install, the tests failed though, but I continued and ran rails server, and ngrok 3000.
 
 2. In Twilio configure your phone to your - "http://111ngroknumbers.ngrok.com/ivr/welcome" (need to put $20 in account to have a balance to work from).
 
